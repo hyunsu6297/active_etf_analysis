@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Iterable
+from urllib.parse import urlsplit, urlunsplit
 
 import pandas as pd
 import requests
@@ -139,9 +140,17 @@ def download_file(
         return existing[0], url
 
     response = requests.get(url, timeout=60)
+    if response.status_code == 403 and urlsplit(url).hostname == "www.samsungactive.co.kr":
+        parts = urlsplit(url)
+        fallback_url = urlunsplit((parts.scheme, "www.samsungfund.com", parts.path, parts.query, parts.fragment))
+        response = requests.get(fallback_url, timeout=60)
+        url = fallback_url
     response.raise_for_status()
     if not response.content:
         raise ValueError(f"Empty response for {source.etf_name} {target_date:%Y-%m-%d}")
+
+    if urlsplit(url).path.endswith("/excel_pdf.do") and not response.content.startswith(bytes.fromhex("D0CF11E0")):
+        raise ValueError(f"Unexpected Excel content for {source.etf_name} {target_date:%Y-%m-%d}")
 
     ext = extension_from_response(response, url)
     output_path = date_dir / f"{stem}{ext}"

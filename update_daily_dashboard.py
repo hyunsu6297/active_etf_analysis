@@ -4,7 +4,7 @@ import argparse
 import shutil
 import subprocess
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -52,12 +52,13 @@ def main() -> None:
     elif target_date.weekday() >= 5:
         print(f"{target_date} is a weekend; rebuilding from existing data.", flush=True)
     else:
+        start_date = target_date - timedelta(days=14)
         run_step(
             [
                 sys.executable,
                 "etf_holdings_pipeline.py",
                 "--start",
-                target_date.isoformat(),
+                start_date.isoformat(),
                 "--end",
                 target_date.isoformat(),
                 "--skip-existing",

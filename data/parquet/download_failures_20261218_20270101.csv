@@ -1,0 +1,13 @@
+﻿as_of_date,issuer,etf_name,error
+2026-12-25,삼성,S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE4&gijunYMD=20261225
+2026-12-25,삼성,KODEX S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ9&gijunYMD=20261225
+2026-12-25,삼성,나스닥100,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE3&gijunYMD=20261225
+2026-12-25,삼성,KOACT 나스닥,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ1&gijunYMD=20261225
+2026-12-31,삼성,S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE4&gijunYMD=20261231
+2026-12-31,삼성,KODEX S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ9&gijunYMD=20261231
+2026-12-31,삼성,나스닥100,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE3&gijunYMD=20261231
+2026-12-31,삼성,KOACT 나스닥,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ1&gijunYMD=20261231
+2027-01-01,삼성,S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE4&gijunYMD=20270101
+2027-01-01,삼성,KODEX S&P500,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ9&gijunYMD=20270101
+2027-01-01,삼성,나스닥100,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFE3&gijunYMD=20270101
+2027-01-01,삼성,KOACT 나스닥,502 Server Error: Bad Gateway for url: https://www.samsungfund.com/excel_pdf.do?fId=2ETFQ1&gijunYMD=20270101
